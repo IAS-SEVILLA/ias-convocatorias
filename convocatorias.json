@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "airlines": [
   {
    "id": "airnostrum",
@@ -625,44 +625,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ek-lis-1124",
-   "airline": "emirates",
-   "date": "2026-11-24",
-   "time": "09:00",
-   "city": "Lisboa",
-   "country": "Portugal",
-   "kind": "Open Day",
-   "access": "libre",
-   "venue": "Lisbon Marriott Hotel · Av. dos Combatentes, 45",
-   "notes": "Organizado con la agencia Fly Right Intl.",
-   "link": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "docs": [
-    "Documento de identidad en vigor (pasaporte, DNI o carné de conducir)",
-    "CV actualizado en inglés (copia digital en el móvil)",
-    "Copia del título de estudios (digital)",
-    "Copia del pasaporte en PDF (digital)"
-   ]
-  },
-  {
-   "id": "ek-agp-1124",
-   "airline": "emirates",
-   "date": "2026-11-24",
-   "time": "09:00",
-   "city": "Málaga",
-   "country": "España",
-   "kind": "Open Day",
-   "access": "libre",
-   "venue": "Hilton Garden Inn Málaga · Av. de Velázquez, 126",
-   "notes": "El más cercano a Sevilla. No hace falta inscribirse antes. Lleva CV en inglés y documento de identidad.",
-   "link": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "docs": [
-    "Documento de identidad en vigor (pasaporte, DNI o carné de conducir)",
-    "CV actualizado en inglés (copia digital en el móvil)",
-    "Copia del título de estudios (digital)",
-    "Copia del pasaporte en PDF (digital)"
-   ]
-  },
   {
    "id": "ek-fao-1126",
    "airline": "emirates",
