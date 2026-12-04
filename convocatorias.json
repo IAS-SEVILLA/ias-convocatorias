@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "airlines": [
   {
    "id": "airnostrum",
@@ -626,44 +626,6 @@
  ],
  "events": [
   {
-   "id": "ek-fao-1126",
-   "airline": "emirates",
-   "date": "2026-11-26",
-   "time": "09:00",
-   "city": "Faro",
-   "country": "Portugal",
-   "kind": "Open Day",
-   "access": "libre",
-   "venue": "AP Eva Senses · Av. da República, 1",
-   "notes": "Organizado con la agencia Fly Right Intl. A poco más de 2 h de Sevilla por carretera.",
-   "link": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "docs": [
-    "Documento de identidad en vigor (pasaporte, DNI o carné de conducir)",
-    "CV actualizado en inglés (copia digital en el móvil)",
-    "Copia del título de estudios (digital)",
-    "Copia del pasaporte en PDF (digital)"
-   ]
-  },
-  {
-   "id": "ek-mad-1126",
-   "airline": "emirates",
-   "date": "2026-11-26",
-   "time": "09:00",
-   "city": "Madrid",
-   "country": "España",
-   "kind": "Open Day",
-   "access": "libre",
-   "venue": "Novotel Madrid Center · O'Donnell, 53",
-   "notes": "No hace falta inscribirse antes. Lleva CV en inglés y documento de identidad.",
-   "link": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "docs": [
-    "Documento de identidad en vigor (pasaporte, DNI o carné de conducir)",
-    "CV actualizado en inglés (copia digital en el móvil)",
-    "Copia del título de estudios (digital)",
-    "Copia del pasaporte en PDF (digital)"
-   ]
-  },
-  {
    "id": "fr-pmi-1127",
    "airline": "ryanair",
    "date": "2026-11-27",
@@ -675,6 +637,32 @@
    "venue": "Se comunica tras revisar la candidatura",
    "notes": "Lo organizaría Crewlink, agencia de selección de Ryanair. Ojo: no aparece en los anuncios de Crewlink y varios recopiladores atribuyen esta fecha a otra aerolínea. Confírmala en careers.ryanair.com antes de desplazarte.",
    "link": "https://careers.ryanair.com/"
+  },
+  {
+   "id": "ek-alc-1204",
+   "airline": "emirates",
+   "date": "2026-12-04",
+   "time": "09:00",
+   "city": "Alicante",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "NH Alicante",
+   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ek-vlc-1206",
+   "airline": "emirates",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "city": "Valencia",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "Meliá Valencia",
+   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
   },
   {
    "id": "ey-opo-1208",
@@ -701,6 +689,46 @@
    "venue": "Sede en Lisboa (se indica al registrarse)",
    "notes": "Oportunidad de acelerar la candidatura y conocer al equipo de selección. Requiere registro previo.",
    "link": "https://join.smartrecruiters.com/EtihadAirways5/eda99efe-6c29-4961-b0a0-f8520373c0bd-cabin-crew-recruitment-day-lisbon-november-2026"
+  },
+  {
+   "id": "ek-bcn-1214",
+   "airline": "emirates",
+   "date": "2026-12-14",
+   "time": "09:00",
+   "city": "Barcelona",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "Four Points by Sheraton Barcelona Diagonal",
+   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ek-sdr-1217",
+   "airline": "emirates",
+   "date": "2026-12-17",
+   "time": "09:00",
+   "city": "Santander",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "Gran Hotel Sardinero",
+   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ib-tcp-2026",
+   "airline": "iberia",
+   "date": null,
+   "time": "",
+   "city": "Madrid o Barcelona",
+   "country": "España",
+   "kind": "Convocatoria TCP",
+   "access": "online",
+   "status": "candidaturas hasta el 4 ene",
+   "venue": "Candidatura online en el portal de empleo de Iberia",
+   "notes": "Nuevo proceso de selección de TCP con base en Madrid o Barcelona. La selección se hace por grupos y de forma escalonada hasta el cierre. Consultas: selecciontcp@iberia.es. Plazo según recopiladores; confírmalo en el portal oficial.",
+   "link": "https://portal.iberia.es/iberiaEmpleo/"
   },
   {
    "id": "i2-open",
