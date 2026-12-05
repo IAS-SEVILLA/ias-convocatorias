@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "airlines": [
   {
    "id": "airnostrum",
@@ -626,19 +626,6 @@
  ],
  "events": [
   {
-   "id": "fr-pmi-1127",
-   "airline": "ryanair",
-   "date": "2026-11-27",
-   "time": "",
-   "city": "Palma de Mallorca",
-   "country": "España",
-   "kind": "Recruitment Day",
-   "access": "invitacion",
-   "venue": "Se comunica tras revisar la candidatura",
-   "notes": "Lo organizaría Crewlink, agencia de selección de Ryanair. Ojo: no aparece en los anuncios de Crewlink y varios recopiladores atribuyen esta fecha a otra aerolínea. Confírmala en careers.ryanair.com antes de desplazarte.",
-   "link": "https://careers.ryanair.com/"
-  },
-  {
    "id": "ek-alc-1204",
    "airline": "emirates",
    "date": "2026-12-04",
@@ -727,8 +714,8 @@
    "access": "online",
    "status": "candidaturas hasta el 4 ene",
    "venue": "Candidatura online en el portal de empleo de Iberia",
-   "notes": "Nuevo proceso de selección de TCP con base en Madrid o Barcelona. La selección se hace por grupos y de forma escalonada hasta el cierre. Consultas: selecciontcp@iberia.es. Plazo según recopiladores; confírmalo en el portal oficial.",
-   "link": "https://portal.iberia.es/iberiaEmpleo/"
+   "notes": "Nuevo proceso de selección de TCP con base en Madrid o Barcelona, publicado en la web de empleo de Iberia. La selección se hace por grupos y de forma escalonada hasta el cierre. Consultas: selecciontcp@iberia.es. Plazo según recopiladores; confírmalo en la oferta.",
+   "link": "https://trabajaconnosotros.iberia.es/default/job/Nueva-convocatoria-de-Tripulantes-de-Cabina-de-Pasajeros-2026/2595-es_ES"
   },
   {
    "id": "i2-open",
