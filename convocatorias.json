@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "airlines": [
   {
    "id": "airnostrum",
@@ -665,6 +665,19 @@
    "link": "https://join.smartrecruiters.com/EtihadAirways5/ded48da4-97eb-41e0-bc5e-c632366da1d6-cabin-crew-recruitment-day-porto-november-2026"
   },
   {
+   "id": "i2-mad-1209",
+   "airline": "iberiaexpress",
+   "date": "2026-12-09",
+   "time": "",
+   "city": "Madrid",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "registro",
+   "venue": "Se indica al inscribirse",
+   "notes": "Jornada de selección anunciada por recopiladores (Air-Hostess, Élite AirCrew). Según ellos no hace falta tener ya el certificado de TCP. Inscríbete y confirma hora y lugar en la web de empleo de Iberia Express.",
+   "link": "https://booking.iberiaexpress.com/headhunting/tcp"
+  },
+  {
    "id": "ey-lis-1210",
    "airline": "etihad",
    "date": "2026-12-10",
@@ -691,6 +704,19 @@
    "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
   },
   {
+   "id": "i2-mad-1215",
+   "airline": "iberiaexpress",
+   "date": "2026-12-15",
+   "time": "",
+   "city": "Madrid",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "registro",
+   "venue": "Se indica al inscribirse",
+   "notes": "Jornada de selección anunciada por recopiladores (Air-Hostess, Élite AirCrew). Según ellos no hace falta tener ya el certificado de TCP. Inscríbete y confirma hora y lugar en la web de empleo de Iberia Express.",
+   "link": "https://booking.iberiaexpress.com/headhunting/tcp"
+  },
+  {
    "id": "ek-sdr-1217",
    "airline": "emirates",
    "date": "2026-12-17",
@@ -714,7 +740,7 @@
    "access": "online",
    "status": "candidaturas hasta el 4 ene",
    "venue": "Candidatura online en el portal de empleo de Iberia",
-   "notes": "Nuevo proceso de selección de TCP con base en Madrid o Barcelona, publicado en la web de empleo de Iberia. La selección se hace por grupos y de forma escalonada hasta el cierre. Consultas: selecciontcp@iberia.es. Plazo según recopiladores; confírmalo en la oferta.",
+   "notes": "Nuevo proceso de selección de TCP con base en Madrid o Barcelona, publicado en la web de empleo de Iberia. La selección se hace por grupos y de forma escalonada hasta el cierre. Consultas: selecciontcp@iberia.es. Plazo según recopiladores; confírmalo en la oferta. Según los recopiladores, piden experiencia de vuelo (al menos 300 horas).",
    "link": "https://trabajaconnosotros.iberia.es/default/job/Nueva-convocatoria-de-Tripulantes-de-Cabina-de-Pasajeros-2026/2595-es_ES"
   },
   {
