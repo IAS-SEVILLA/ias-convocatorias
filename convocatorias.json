@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "airlines": [
   {
    "id": "airnostrum",
@@ -625,19 +625,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ek-alc-1204",
-   "airline": "emirates",
-   "date": "2026-12-04",
-   "time": "09:00",
-   "city": "Alicante",
-   "country": "España",
-   "kind": "Open Day",
-   "access": "libre",
-   "venue": "NH Alicante",
-   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
-   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
-  },
   {
    "id": "ek-vlc-1206",
    "airline": "emirates",
