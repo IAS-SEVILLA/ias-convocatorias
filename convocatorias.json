@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "airlines": [
   {
    "id": "airnostrum",
@@ -625,19 +625,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ey-opo-1208",
-   "airline": "etihad",
-   "date": "2026-12-08",
-   "time": "09:00",
-   "city": "Oporto",
-   "country": "Portugal",
-   "kind": "Recruitment Day",
-   "access": "registro",
-   "venue": "Sede en Oporto (se indica al registrarse)",
-   "notes": "Requiere registro previo en la web de Etihad.",
-   "link": "https://join.smartrecruiters.com/EtihadAirways5/ded48da4-97eb-41e0-bc5e-c632366da1d6-cabin-crew-recruitment-day-porto-november-2026"
-  },
   {
    "id": "i2-mad-1209",
    "airline": "iberiaexpress",
