@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "airlines": [
   {
    "id": "airnostrum",
@@ -625,19 +625,6 @@
   }
  ],
  "events": [
-  {
-   "id": "i2-mad-1209",
-   "airline": "iberiaexpress",
-   "date": "2026-12-09",
-   "time": "",
-   "city": "Madrid",
-   "country": "España",
-   "kind": "Open Day",
-   "access": "registro",
-   "venue": "Se indica al inscribirse",
-   "notes": "Jornada de selección anunciada por recopiladores (Air-Hostess, Élite AirCrew). Según ellos no hace falta tener ya el certificado de TCP. Inscríbete y confirma hora y lugar en la web de empleo de Iberia Express.",
-   "link": "https://booking.iberiaexpress.com/headhunting/tcp"
-  },
   {
    "id": "ey-lis-1210",
    "airline": "etihad",
