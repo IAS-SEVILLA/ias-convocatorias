@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "airlines": [
   {
    "id": "airnostrum",
@@ -625,19 +625,6 @@
   }
  ],
  "events": [
-  {
-   "id": "ey-lis-1210",
-   "airline": "etihad",
-   "date": "2026-12-10",
-   "time": "09:00",
-   "city": "Lisboa",
-   "country": "Portugal",
-   "kind": "Recruitment Day",
-   "access": "registro",
-   "venue": "Sede en Lisboa (se indica al registrarse)",
-   "notes": "Oportunidad de acelerar la candidatura y conocer al equipo de selección. Requiere registro previo.",
-   "link": "https://join.smartrecruiters.com/EtihadAirways5/eda99efe-6c29-4961-b0a0-f8520373c0bd-cabin-crew-recruitment-day-lisbon-november-2026"
-  },
   {
    "id": "ek-bcn-1214",
    "airline": "emirates",
