@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "airlines": [
   {
    "id": "airnostrum",
@@ -626,15 +626,28 @@
  ],
  "events": [
   {
-   "id": "ek-sdr-1217",
+   "id": "ek-alc-0116",
    "airline": "emirates",
-   "date": "2026-12-17",
+   "date": "2027-01-16",
    "time": "09:00",
-   "city": "Santander",
+   "city": "Alicante",
    "country": "España",
    "kind": "Open Day",
    "access": "libre",
-   "venue": "Gran Hotel Sardinero",
+   "venue": "Hotel NH Alicante, Calle México 18",
+   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ek-bcn-0118",
+   "airline": "emirates",
+   "date": "2027-01-18",
+   "time": "09:00",
+   "city": "Barcelona",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "Four Points by Sheraton Barcelona Diagonal, Av. Diagonal 161-163",
    "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
    "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
   },
