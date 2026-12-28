@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "airlines": [
   {
    "id": "airnostrum",
@@ -649,6 +649,33 @@
    "access": "libre",
    "venue": "Four Points by Sheraton Barcelona Diagonal, Av. Diagonal 161-163",
    "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ek-mad-0128",
+   "airline": "emirates",
+   "date": "2027-01-28",
+   "time": "09:00",
+   "city": "Madrid",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "Novotel Madrid Center, C/ O'Donnell 53",
+   "notes": "Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates antes de desplazarte.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ek-agp-0126",
+   "airline": "emirates",
+   "date": null,
+   "status": "fecha por confirmar (25 o 26 ene)",
+   "time": "09:00",
+   "city": "Málaga",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "libre",
+   "venue": "Por confirmar",
+   "notes": "Los recopiladores no coinciden en la fecha (25 o 26 de enero) ni publican el lugar. Consulta la web de Emirates antes de desplazarte.",
    "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
   },
   {
