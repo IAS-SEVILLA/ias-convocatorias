@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "airlines": [
   {
    "id": "airnostrum",
@@ -667,15 +667,14 @@
   {
    "id": "ek-agp-0126",
    "airline": "emirates",
-   "date": null,
-   "status": "fecha por confirmar (25 o 26 ene)",
+   "date": "2027-01-26",
    "time": "09:00",
    "city": "Málaga",
    "country": "España",
    "kind": "Open Day",
    "access": "libre",
    "venue": "Por confirmar",
-   "notes": "Los recopiladores no coinciden en la fecha (25 o 26 de enero) ni publican el lugar. Consulta la web de Emirates antes de desplazarte.",
+   "notes": "Fecha publicada por recopiladores de convocatorias; el lugar aún no se ha publicado. Confírmalo en la web de Emirates antes de desplazarte.",
    "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
   },
   {
