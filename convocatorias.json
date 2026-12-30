@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "airlines": [
   {
    "id": "airnostrum",
@@ -678,6 +678,99 @@
    "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
   },
   {
+   "id": "5m-agp-0114",
+   "airline": "melair",
+   "date": "2027-01-14",
+   "time": "09:00",
+   "city": "Málaga",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "registro",
+   "venue": "Hotel NH Málaga (confirma la sede en la oferta)",
+   "notes": "Horario de 9:00 a 17:00. Hay que inscribirse antes en la oferta de InfoJobs. Fecha publicada por recopiladores de convocatorias; confirma fecha y lugar en la oferta o con Melair antes de desplazarte.",
+   "link": "https://jobs.airnostrum.es/MELAIR/go/MELAIRES/5077201/"
+  },
+  {
+   "id": "fr-opo-0114",
+   "airline": "ryanair",
+   "date": "2027-01-14",
+   "time": "",
+   "city": "Oporto",
+   "country": "Portugal",
+   "kind": "Recruitment Day",
+   "access": "invitacion",
+   "venue": "Aeropuerto de Oporto",
+   "notes": "Primero se envía la candidatura online; tras revisarla, te invitan a la jornada. La organiza Crewlink, agencia oficial de selección de Ryanair.",
+   "link": "https://careers.ryanair.com/jobs/cabin-crew-recruitment-day-porto-14-january-2027/"
+  },
+  {
+   "id": "fr-lis-0121",
+   "airline": "ryanair",
+   "date": "2027-01-21",
+   "time": "",
+   "city": "Lisboa",
+   "country": "Portugal",
+   "kind": "Recruitment Day",
+   "access": "invitacion",
+   "venue": "Aeropuerto de Lisboa",
+   "notes": "Se accede con candidatura online previa. La organiza Crewlink, agencia oficial de selección de Ryanair. Fecha publicada por recopiladores de convocatorias; confírmala en la web de empleo de Ryanair.",
+   "link": "https://careers.ryanair.com/jobs/?page=1&search=cabin+crew"
+  },
+  {
+   "id": "ek-cbr-0125",
+   "airline": "emirates",
+   "date": "2027-01-25",
+   "time": "",
+   "city": "Coímbra",
+   "country": "Portugal",
+   "kind": "Assessment Day",
+   "access": "invitacion",
+   "venue": "Se indica en la invitación",
+   "notes": "Solo con invitación, tras enviar la candidatura online. Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "ek-lis-0127",
+   "airline": "emirates",
+   "date": "2027-01-27",
+   "time": "",
+   "city": "Lisboa",
+   "country": "Portugal",
+   "kind": "Assessment Day",
+   "access": "invitacion",
+   "venue": "Se indica en la invitación",
+   "notes": "Solo con invitación, tras enviar la candidatura online. Fecha publicada por recopiladores de convocatorias; confírmala en la web de Emirates.",
+   "link": "https://www.emiratesgroupcareers.com/cabin-crew/"
+  },
+  {
+   "id": "rx-mad",
+   "airline": "riyadhair",
+   "date": null,
+   "time": "",
+   "city": "Madrid",
+   "country": "España",
+   "kind": "Recruitment Event",
+   "access": "invitacion",
+   "status": "fecha según invitación",
+   "venue": "Se indica en la invitación",
+   "notes": "Primero se envía la candidatura online; la fecha y el lugar no se han publicado. Comprueba que la oferta sigue activa antes de inscribirte.",
+   "link": "https://cabincrew-riyadhair.icims.com/jobs/2531/cabin-crew---recruitment-event-%7c-madrid%2c-spain/job"
+  },
+  {
+   "id": "rx-lis",
+   "airline": "riyadhair",
+   "date": null,
+   "time": "",
+   "city": "Lisboa",
+   "country": "Portugal",
+   "kind": "Recruitment Event",
+   "access": "invitacion",
+   "status": "fecha según invitación",
+   "venue": "Se indica en la invitación",
+   "notes": "Anunciado por recopiladores en diciembre; la fecha y el lugar no se han publicado. Primero se envía la candidatura online. Confírmalo con Riyadh Air antes de inscribirte.",
+   "link": "https://www.cabincrewhub.net/2026/12/riyadh-air-cabin-crew-recruitment-lisbon.html"
+  },
+  {
    "id": "ib-tcp-2026",
    "airline": "iberia",
    "date": null,
@@ -725,9 +818,9 @@
    "country": "España",
    "kind": "Candidatura abierta",
    "access": "online",
-   "status": "abierta",
+   "status": "por confirmar",
    "venue": "Envío de CV online",
-   "notes": "",
+   "notes": "Norwegian publica en su web de empleo las bases con plazas. Algún recopilador da por cerrada la última oferta para España: comprueba que tu base aparece antes de inscribirte.",
    "link": "https://careers.norwegian.com/go/Cabin-Crew/777802/"
   },
   {
@@ -832,7 +925,7 @@
    "access": "online",
    "status": "abierta",
    "venue": "Candidatura online",
-   "notes": "Swiftair busca tripulantes de cabina con base en Ibiza (anunciado por Diarioazafata el 22 nov). Consulta requisitos y plazo en su web de empleo antes de inscribirte.",
+   "notes": "Swiftair busca tripulantes de cabina con base en Ibiza (anunciado por recopiladores a finales de noviembre). Según ellos, piden bachillerato o equivalente, certificado de TCP y certificado médico en vigor, español nativo e inglés avanzado; se valoran la experiencia y residir en Ibiza. Confirma requisitos y plazo en su web de empleo.",
    "link": "https://www.swiftair.com/work-offers/"
   },
   {
