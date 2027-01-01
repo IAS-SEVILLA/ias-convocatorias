@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "airlines": [
   {
    "id": "airnostrum",
@@ -783,6 +783,20 @@
    "venue": "Candidatura online en el portal de empleo de Iberia",
    "notes": "Nuevo proceso de selección de TCP con base en Madrid o Barcelona, publicado en la web de empleo de Iberia. La selección se hace por grupos y de forma escalonada hasta el cierre. Consultas: selecciontcp@iberia.es. Plazo según recopiladores; confírmalo en la oferta. Según los recopiladores, piden experiencia de vuelo (al menos 300 horas).",
    "link": "https://trabajaconnosotros.iberia.es/default/job/Nueva-convocatoria-de-Tripulantes-de-Cabina-de-Pasajeros-2026/2595-es_ES"
+  },
+  {
+   "id": "ux-mad-2027",
+   "airline": "aireuropa",
+   "date": null,
+   "time": "",
+   "city": "Madrid",
+   "country": "España",
+   "kind": "Convocatoria TCP",
+   "access": "online",
+   "status": "candidaturas hasta el 10 ene",
+   "venue": "Candidatura online en la web de empleo de Air Europa",
+   "notes": "Convocatoria de TCP con base en Madrid publicada en la web de empleo de Air Europa. Según los recopiladores, la incorporación sería entre marzo y abril de 2027 y podría haber un segundo llamamiento. Confirma plazo y requisitos en la oferta.",
+   "link": "https://vacantes.aireuropa.com/jobs/tripulante-cabina-pasajeros-tcp-aireuropa-madrid-e2836b99-7020-4501-922a-7fd82f19f4f5"
   },
   {
    "id": "i2-open",
