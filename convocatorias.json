@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "airlines": [
   {
    "id": "airnostrum",
@@ -625,6 +625,32 @@
   }
  ],
  "events": [
+  {
+   "id": "i2-tfn-0119",
+   "airline": "iberiaexpress",
+   "date": "2027-01-19",
+   "time": "",
+   "city": "Tenerife Norte",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "registro",
+   "venue": "Se indica al inscribirse",
+   "notes": "Jornada de selección anunciada por Iberia Express en prensa. No hace falta experiencia previa y se admiten candidatos con o sin certificado de TCP. Hay que inscribirse antes en el enlace de la compañía; hora y lugar se indican al inscribirse.",
+   "link": "https://booking.iberiaexpress.com/headhunting/tcp"
+  },
+  {
+   "id": "i2-lpa-0120",
+   "airline": "iberiaexpress",
+   "date": "2027-01-20",
+   "time": "",
+   "city": "Gran Canaria",
+   "country": "España",
+   "kind": "Open Day",
+   "access": "registro",
+   "venue": "Se indica al inscribirse",
+   "notes": "Jornada de selección anunciada por Iberia Express en prensa. No hace falta experiencia previa y se admiten candidatos con o sin certificado de TCP. Hay que inscribirse antes en el enlace de la compañía; hora y lugar se indican al inscribirse.",
+   "link": "https://booking.iberiaexpress.com/headhunting/tcp"
+  },
   {
    "id": "ek-alc-0116",
    "airline": "emirates",
